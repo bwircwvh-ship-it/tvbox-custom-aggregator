@@ -1,0 +1,157 @@
+{
+  "sources_total": 30,
+  "sources_parsed": 18,
+  "sites_merged": 997,
+  "sources": [
+    {
+      "url": "https://9280.kstore.vip/newwex.json",
+      "ok": true,
+      "sites": 97
+    },
+    {
+      "url": "https://tv.xn--yhqu5zs87a.top",
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "url": "http://www.xn--sss604efuw.net/tv",
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "url": "http://肥猫.net/",
+      "ok": false,
+      "error": "'latin-1' codec can't encode characters in position 0-1: ordinal not in range(256)"
+    },
+    {
+      "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "url": "http://home.jundie.top:81/top98.json",
+      "ok": true,
+      "sites": 24
+    },
+    {
+      "url": "http://xhztv.top/xhz",
+      "ok": true,
+      "sites": 54
+    },
+    {
+      "url": "https://9xi4o.tk/0725.json",
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://ym.wya6.cn/",
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://xn--sdds-rp5imh.v.nxog.top/apitv.php?id=3",
+      "ok": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xn--sdds-rp5imh.v.nxog.top'. (_ssl.c:1147)>"
+    },
+    {
+      "url": "http://xhztv.top/4k.json",
+      "ok": false,
+      "error": "Invalid control character at: line 682 column 142 (char 19090)"
+    },
+    {
+      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+      "ok": true,
+      "sites": 34
+    },
+    {
+      "url": "https://tv.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=tv",
+      "ok": false,
+      "error": "'ascii' codec can't encode characters in position 18-22: ordinal not in range(128)"
+    },
+    {
+      "url": "https://qist.wyfc.qzz.io/fty.json",
+      "ok": true,
+      "sites": 50
+    },
+    {
+      "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
+      "ok": true,
+      "sites": 113
+    },
+    {
+      "url": "https://9280.kstore.space/newwex.json",
+      "ok": true,
+      "sites": 97
+    },
+    {
+      "url": "https://fty.888484.xyz/tv",
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "url": "https://www.iyouhun.com/tv/wex",
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "url": "https://raw.liucn.cc/box/m.json",
+      "ok": true,
+      "sites": 234
+    },
+    {
+      "url": "https://tv.203511.xyz/0821.json",
+      "ok": true,
+      "sites": 36
+    },
+    {
+      "url": "http://124.223.214.31:8/api.json",
+      "ok": true,
+      "sites": 2
+    },
+    {
+      "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
+      "ok": true,
+      "sites": 36
+    },
+    {
+      "url": "http://47.96.82.41:5188/api.json",
+      "ok": true,
+      "sites": 90
+    },
+    {
+      "url": "https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt",
+      "ok": true,
+      "sites": 1
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json",
+      "ok": true,
+      "sites": 234
+    },
+    {
+      "url": "https://6800.kstore.vip/fish.json",
+      "ok": true,
+      "sites": 104
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
+      "ok": false,
+      "error": "Invalid control character at: line 2819 column 25 (char 76078)"
+    },
+    {
+      "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
+      "ok": true,
+      "sites": 113
+    },
+    {
+      "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
+      "ok": true,
+      "sites": 161
+    },
+    {
+      "url": "http://550.3vcn.work/wdjyys.json",
+      "ok": true,
+      "sites": 106
+    }
+  ]
+}
