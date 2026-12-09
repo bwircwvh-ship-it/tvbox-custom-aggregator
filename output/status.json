@@ -1,7 +1,7 @@
 {
-  "sources_total": 30,
-  "sources_parsed": 18,
-  "sites_merged": 997,
+  "sources_total": 31,
+  "sources_parsed": 17,
+  "sites_merged": 893,
   "sources": [
     {
       "url": "https://9280.kstore.vip/newwex.json",
@@ -14,9 +14,9 @@
       "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
-      "url": "http://www.xn--sss604efuw.net/tv",
+      "url": "http://www.饭太硬.net/tv",
       "ok": false,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "error": "'latin-1' codec can't encode characters in position 4-6: ordinal not in range(256)"
     },
     {
       "url": "http://肥猫.net/",
@@ -76,7 +76,7 @@
     {
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "ok": true,
-      "sites": 113
+      "sites": 112
     },
     {
       "url": "https://9280.kstore.space/newwex.json",
@@ -130,8 +130,13 @@
     },
     {
       "url": "https://6800.kstore.vip/fish.json",
-      "ok": true,
-      "sites": 104
+      "ok": false,
+      "error": "HTTP Error 401: "
+    },
+    {
+      "url": "http://www.xn--sss604efuw.net/tv",
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
@@ -141,7 +146,7 @@
     {
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
       "ok": true,
-      "sites": 113
+      "sites": 112
     },
     {
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
