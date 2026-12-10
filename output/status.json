@@ -1,7 +1,7 @@
 {
   "sources_total": 31,
   "sources_parsed": 17,
-  "sites_merged": 893,
+  "sites_merged": 883,
   "sources": [
     {
       "url": "https://9280.kstore.vip/newwex.json",
@@ -76,7 +76,7 @@
     {
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "ok": true,
-      "sites": 112
+      "sites": 111
     },
     {
       "url": "https://9280.kstore.space/newwex.json",
@@ -146,12 +146,12 @@
     {
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
       "ok": true,
-      "sites": 112
+      "sites": 111
     },
     {
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
       "ok": true,
-      "sites": 161
+      "sites": 151
     },
     {
       "url": "http://550.3vcn.work/wdjyys.json",
