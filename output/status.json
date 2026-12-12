@@ -1,7 +1,7 @@
 {
   "sources_total": 31,
-  "sources_parsed": 17,
-  "sites_merged": 884,
+  "sources_parsed": 16,
+  "sites_merged": 778,
   "sources": [
     {
       "url": "https://9280.kstore.vip/newwex.json",
@@ -155,8 +155,8 @@
     },
     {
       "url": "http://550.3vcn.work/wdjyys.json",
-      "ok": true,
-      "sites": 106
+      "ok": false,
+      "error": "<urlopen error [Errno 111] Connection refused>"
     }
   ]
 }
