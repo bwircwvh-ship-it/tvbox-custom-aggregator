@@ -1,7 +1,7 @@
 {
   "sources_total": 31,
-  "sources_parsed": 16,
-  "sites_merged": 778,
+  "sources_parsed": 18,
+  "sites_merged": 983,
   "sources": [
     {
       "url": "https://9280.kstore.vip/newwex.json",
@@ -130,8 +130,8 @@
     },
     {
       "url": "https://6800.kstore.vip/fish.json",
-      "ok": false,
-      "error": "HTTP Error 401: "
+      "ok": true,
+      "sites": 99
     },
     {
       "url": "http://www.xn--sss604efuw.net/tv",
@@ -155,8 +155,8 @@
     },
     {
       "url": "http://550.3vcn.work/wdjyys.json",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>"
+      "ok": true,
+      "sites": 106
     }
   ]
 }
