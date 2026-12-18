@@ -1,7 +1,7 @@
 {
   "sources_total": 31,
   "sources_parsed": 18,
-  "sites_merged": 985,
+  "sites_merged": 987,
   "sources": [
     {
       "url": "https://9280.kstore.vip/newwex.json",
@@ -51,7 +51,7 @@
     {
       "url": "https://xn--sdds-rp5imh.v.nxog.top/apitv.php?id=3",
       "ok": false,
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xn--sdds-rp5imh.v.nxog.top'. (_ssl.c:1147)>"
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xn--sdds-rp5imh.v.nxog.top'. (_ssl.c:1148)>"
     },
     {
       "url": "http://xhztv.top/4k.json",
@@ -71,7 +71,7 @@
     {
       "url": "https://qist.wyfc.qzz.io/fty.json",
       "ok": true,
-      "sites": 50
+      "sites": 49
     },
     {
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
@@ -151,7 +151,7 @@
     {
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
       "ok": true,
-      "sites": 152
+      "sites": 153
     },
     {
       "url": "http://550.3vcn.work/wdjyys.json",
