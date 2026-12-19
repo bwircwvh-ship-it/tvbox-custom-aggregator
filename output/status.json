@@ -1,7 +1,7 @@
 {
   "sources_total": 31,
   "sources_parsed": 18,
-  "sites_merged": 987,
+  "sites_merged": 989,
   "sources": [
     {
       "url": "https://9280.kstore.vip/newwex.json",
@@ -26,7 +26,7 @@
     {
       "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
       "ok": false,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "url": "http://home.jundie.top:81/top98.json",
@@ -111,7 +111,7 @@
     {
       "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
       "ok": true,
-      "sites": 36
+      "sites": 37
     },
     {
       "url": "http://47.96.82.41:5188/api.json",
