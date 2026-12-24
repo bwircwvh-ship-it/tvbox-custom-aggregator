@@ -1,12 +1,12 @@
 {
   "sources_total": 31,
-  "sources_parsed": 18,
-  "sites_merged": 989,
+  "sources_parsed": 17,
+  "sites_merged": 968,
   "sources": [
     {
       "url": "https://9280.kstore.vip/newwex.json",
       "ok": true,
-      "sites": 98
+      "sites": 99
     },
     {
       "url": "https://tv.xn--yhqu5zs87a.top",
@@ -30,8 +30,8 @@
     },
     {
       "url": "http://home.jundie.top:81/top98.json",
-      "ok": true,
-      "sites": 24
+      "ok": false,
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "url": "http://xhztv.top/xhz",
@@ -76,17 +76,17 @@
     {
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "ok": true,
-      "sites": 110
+      "sites": 112
     },
     {
       "url": "https://9280.kstore.space/newwex.json",
       "ok": true,
-      "sites": 98
+      "sites": 99
     },
     {
       "url": "https://fty.888484.xyz/tv",
       "ok": false,
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "error": "HTTP Error 520: <none>"
     },
     {
       "url": "https://www.iyouhun.com/tv/wex",
@@ -146,12 +146,12 @@
     {
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/api.json",
       "ok": true,
-      "sites": 110
+      "sites": 112
     },
     {
       "url": "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json",
       "ok": true,
-      "sites": 152
+      "sites": 154
     },
     {
       "url": "http://550.3vcn.work/wdjyys.json",
