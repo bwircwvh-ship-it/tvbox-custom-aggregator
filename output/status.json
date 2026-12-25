@@ -1,7 +1,7 @@
 {
   "sources_total": 31,
-  "sources_parsed": 17,
-  "sites_merged": 968,
+  "sources_parsed": 16,
+  "sites_merged": 776,
   "sources": [
     {
       "url": "https://9280.kstore.vip/newwex.json",
@@ -31,7 +31,7 @@
     {
       "url": "http://home.jundie.top:81/top98.json",
       "ok": false,
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "url": "http://xhztv.top/xhz",
@@ -86,7 +86,7 @@
     {
       "url": "https://fty.888484.xyz/tv",
       "ok": false,
-      "error": "HTTP Error 520: <none>"
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "url": "https://www.iyouhun.com/tv/wex",
@@ -106,7 +106,7 @@
     {
       "url": "http://124.223.214.31:8/api.json",
       "ok": true,
-      "sites": 2
+      "sites": 65
     },
     {
       "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
@@ -116,7 +116,7 @@
     {
       "url": "http://47.96.82.41:5188/api.json",
       "ok": true,
-      "sites": 90
+      "sites": 65
     },
     {
       "url": "https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt",
@@ -155,8 +155,8 @@
     },
     {
       "url": "http://550.3vcn.work/wdjyys.json",
-      "ok": true,
-      "sites": 106
+      "ok": false,
+      "error": "[Errno 104] Connection reset by peer"
     }
   ]
 }
