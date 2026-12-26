@@ -1,7 +1,7 @@
 {
   "sources_total": 31,
-  "sources_parsed": 16,
-  "sites_merged": 776,
+  "sources_parsed": 17,
+  "sites_merged": 801,
   "sources": [
     {
       "url": "https://9280.kstore.vip/newwex.json",
@@ -30,8 +30,8 @@
     },
     {
       "url": "http://home.jundie.top:81/top98.json",
-      "ok": false,
-      "error": "<urlopen error [Errno 113] No route to host>"
+      "ok": true,
+      "sites": 24
     },
     {
       "url": "http://xhztv.top/xhz",
@@ -156,7 +156,7 @@
     {
       "url": "http://550.3vcn.work/wdjyys.json",
       "ok": false,
-      "error": "[Errno 104] Connection reset by peer"
+      "error": "<urlopen error [Errno 111] Connection refused>"
     }
   ]
 }
